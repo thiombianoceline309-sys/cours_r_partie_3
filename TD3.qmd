@@ -4,3 +4,9 @@ format: html
 editor: visual
 ---
 
+## Importation de la base 
+
+```{r}
+   
+```
+
